@@ -18,8 +18,10 @@ bad edit fails loudly instead of producing an unjudged entry.
 
 ## The excuse
 
-Navigation sent the driver through a parade route; the crowd's expectations
-did the rest. One premise, one turn, no alibi required.
+The narrator treats the snooze button like a negotiation: asking for just
+five more minutes, then losing far more than five — the whole morning
+changes hands in the settlement. The joke lands on the gap between the
+small bargain requested and the total loss accepted.
 
 ## License
 
